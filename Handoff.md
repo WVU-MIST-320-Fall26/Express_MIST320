@@ -1,6 +1,5 @@
 Handoff Documentation: iBelong Self-Service Patient Portal & Intelligent Intake Engine
 
-Release: v1.0.0 (final baseline)
 Prepared by: Aidan McClintock (Project Manager), Matthew Tarallo (Business Analyst), Landon Sifford (Systems Architect)
 Date: December 2026
 
