@@ -1,7 +1,5 @@
 Handoff Documentation: iBelong Self-Service Patient Portal & Intelligent Intake Engine
 
-Prepared by: Aidan McClintock (Project Manager), Matthew Tarallo (Business Analyst), Landon Sifford (Systems Architect)
-Date: December 2026
 
 This document hands the iBelong Patient Portal project from the delivery team to the operations and clinic teams. It covers what was delivered, how the system fits together, how to run and support it, and where every project artifact lives.
 
